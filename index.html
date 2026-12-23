@@ -223,7 +223,7 @@ figure.spot{margin:0}
 .cert-foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid rgba(166,127,46,.35);text-align:left}
 .cert .date{font-family:var(--type);font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;line-height:1.7}
 .cert .date b{display:block;font-family:var(--serif);font-size:18px;letter-spacing:0;text-transform:none;color:var(--ink)}
-.cert-img{display:block;margin:26px auto 10px;max-width:680px;border:1px solid var(--gold);border-radius:4px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(43,29,18,.24);transition:.2s}
+.cert-img{display:block;margin:26px auto 10px;width:94%;max-width:470px;border:1px solid var(--gold);border-radius:4px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(43,29,18,.24);transition:.2s}
 .cert-img img{width:100%;height:auto}
 .cert-img:hover,.cert-img:focus-visible{border-color:var(--burgundy);transform:translateY(-3px);box-shadow:0 20px 42px rgba(43,29,18,.3)}
 .cert .tap{margin:0 0 4px;color:var(--faint);font-family:var(--serif);font-style:italic;font-size:14px}
@@ -1030,20 +1030,14 @@ var I={
   up:'<path d="M12 19V6M6 11l6-6 6 6M4 21h16"/>'
 };
 var skills=[
- ["Desain Tampilan Website",I.pen,"Tampilan website yang rapi dan sesuai karakter usaha, dari halaman utama sampai panel pengelola."],
- ["Desain Grafis Canva",I.brand,"Kebutuhan desain grafis pendukung website dan promosi usaha, dikerjakan dengan Canva."],
- ["Website UMKM",I.shop,"Website usaha lokal yang jelas isinya dan mudah dipakai pelanggan."],
- ["Pengembangan Website",I.code,"HTML, CSS, JavaScript, dan Node.js untuk halaman, interaksi, sampai server pesanan."],
- ["Katalog Menu Online",I.menu,"Menu, harga, dan status tersedia atau habis dalam satu katalog rapi."],
- ["Sistem Antrean & Pesanan",I.queue,"Nomor antrean harian, pengelolaan pesanan, dan status yang bisa dipantau pelanggan."],
- ["Panel Admin Crew/Bos",I.panel,"Panel Crew dan Bos untuk mengelola pesanan dan melihat penjualan."],
+ ["Pengembangan Website & Landing Page",I.code,"HTML, CSS, dan JavaScript untuk membangun halaman dan interaksinya, termasuk landing page untuk usaha lokal, ditambah Node.js untuk server dan logika pesanan."],
+ ["Backend — PHP, Laravel & MySQL",I.panel,"PHP dan framework Laravel untuk logika di sisi server, dengan MySQL untuk menyimpan dan mengelola data website, menu, pesanan, dan pengguna secara rapi."],
+ ["Desain Website & Grafis",I.pen,"Desain tampilan website dan layout mobile yang rapi sesuai karakter usaha, plus desain grafis pendukung dan identitas visual dengan Canva."],
+ ["Website UMKM & Katalog Online",I.shop,"Website usaha lokal yang jelas isinya dan mudah dipakai pelanggan, lengkap dengan katalog menu, harga, dan status tersedia atau habis."],
+ ["Sistem Antrean, Pesanan & Panel Admin",I.queue,"Nomor antrean harian, pengelolaan pesanan, status yang bisa dipantau pelanggan, serta panel Crew dan Bos untuk mengelola pesanan dan melihat penjualan."],
  ["Publikasi Website",I.up,"GitHub, Railway, dan GitHub Pages supaya website live dan bisa dibuka pelanggan."],
  ["Penulisan Artikel SEO",I.search,"Riset kata kunci, struktur judul, meta, internal linking, dan FAQ — 111 artikel terbit di digitalfinger.id, 56 tercatat di posisi 1 Google."],
- ["Google Ads Search",I.meg,"Dasar iklan pencarian Google: struktur kampanye dan grup iklan, tipe pencocokan kata kunci, kata kunci negatif, ekstensi Sitelink, dan iklan pencarian responsif — dibuktikan sertifikat Coursera “Google Ads for Beginners” (22 Desember 2026)."],
- ["Riset Kata Kunci Iklan",I.search,"Riset kata kunci dan target audiens untuk kampanye iklan, termasuk audiens remarketing dan dasar membaca performa kampanye, dari Guided Project Coursera yang sama."],
- ["Branding",I.brand,"Tampilan dan identitas usaha yang konsisten di website."],
- ["Digital Marketing",I.meg,"Membantu usaha dikenal lebih banyak orang secara online."],
- ["Layout Mobile",I.phone,"Layout yang disesuaikan khusus untuk layar HP, enak dilihat dan disentuh."]
+ ["Google Ads & Digital Marketing",I.meg,"Iklan pencarian Google dan promosi online terarah: struktur kampanye dan grup iklan, riset kata kunci dan target audiens, tipe pencocokan, kata kunci negatif, ekstensi Sitelink, iklan pencarian responsif, remarketing, dan dasar membaca performa — dibuktikan sertifikat Coursera “Google Ads for Beginners” (22 Desember 2026)."]
 ];
 var layanan=[
  ["Pembuatan Website",I.globe,"Website untuk kedai, kafe, hotel, dan UMKM — katalog, antrean, pesanan, sampai panel pengelola."],
@@ -1060,7 +1054,9 @@ function fillCards(id,items){
 fillCards("skillGrid",skills); fillCards("layananGrid",layanan);
 var tech=[
  ["HTML","Struktur halaman","&lt;/&gt;","#7a2d12"],["CSS","Tampilan & layout","#","#3f4a3a"],
- ["JavaScript","Interaksi halaman","JS","#8a6a1c"],["Node.js","Server & API pesanan","Nd","#4f5537"],
+ ["JavaScript","Interaksi halaman","JS","#8a6a1c"],["PHP","Bahasa server","Php","#4a4a7a"],
+ ["Laravel","Framework PHP","Lv","#8a2432"],["Node.js","Server & API pesanan","Nd","#4f5537"],
+ ["MySQL","Penyimpanan data","My","#2f5d6e"],
  ["Canva","Desain grafis","Cv","#6e4a6b"],["GitHub","Kode & repositori","Gh","#2b1d12"],
  ["GitHub Pages","Publikasi website","Gp","#5d4a36"],["Railway","Deploy website live","Rw","#6e1423"]
 ];
